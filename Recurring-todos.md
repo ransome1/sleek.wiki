@@ -1,4 +1,3 @@
-# Recurring todos
 If you want a todo to repeat itself you need to add the `rec:` attribute to it.
 
 ### Example 1: Recurrence is set, but due date isn't
