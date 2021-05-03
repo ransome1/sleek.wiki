@@ -1,5 +1,3 @@
-# Keyboard shortcuts
-
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | CMD + N  |
