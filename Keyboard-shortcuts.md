@@ -1,4 +1,4 @@
-### Until v1.0.3
+## Until v1.0.3
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | CMD + N  |
@@ -12,7 +12,7 @@
 | Set priority (Input window must be open)  | Ctrl + Shift + [A-Z]  | Ctrl + Shift + [A-Z] |
 | Submit todo (Input window must be open)  | Ctrl + Enter  | CMD + Enter |
 
-### from v1.0.4 on
+## From v1.0.4 on
 Borrowed from https://github.com/benrhughes/todotxt.net
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
