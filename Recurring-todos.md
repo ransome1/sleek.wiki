@@ -1,11 +1,8 @@
 If you want a todo to repeat itself you need to add the `rec:` attribute to it.
 
-### Example 1: Recurrence is set, but due date isn't
-A todo that will recur every two weeks: `Example todo rec:2w`
+Looking at this example `Example todo rec:w`, you can see this todo doesn't have a due date, but a recurrence. Once this todo is set complete, a duplicate will be created. The _recurrence time frame_ of one week will be added to the _date of completion_ which will then become the new due date of this todo. For instance, if you mark this todo complete on the 2021-06-01, the duplicate will look like this: `2021-06-01 Example todo due:2021-06-08 rec:w`
 
-As you can see this todo does not have a due date, but a recurrence. Once this todo is set complete, a duplicate will be created. The _recurrence time frame_ of two weeks will be added to the _date of completion_ which will then become the new due date of this todo. For instance, if you mark this todo complete on the 2021-04-26, the duplicate will look like this: `Example todo due:2021-05-10 rec:2w`
+### Business days
+In this example a todo that will recur every fourth _business day_: `Example todo rec:4b`
 
-### Example 2: Recurrence and due date are set
-A todo that will recur every two weeks starting on a specific due date: `Example todo due:2021-04-26 rec:2w`
-
-In this example a duplicate of the todo will be created automatically once the due day has been reached. The `recurrence time frame` will thereby be added to the `former due date`. The duplicate will then be `Example todo due:2021-05-10 rec:2w`
+Business days in sleek are defined from Monday to Friday, not Saturday and not Sunday. If you for instance create and complete the above mentioned todo on 2021-06-01, the due date of the now created duplicate set to the following Monday. If the recurrence would have been `rec:4d` (every fourth day) the due date would have been set to the next Saturday.
