@@ -51,13 +51,13 @@ Each of these will be described in more detail in the following sections.
 ## Project Match
 
 * The symbol `+` introduces a project match.  By itself, the `+` matches any todo with a project.
-* `+bi` will match any todo with a project that begins with the letters `bi`.
+* `+bi` will match any todo with a project that contains the sub-string `bi`.
 * `+"big"` or `+big"` specifies an exact match, so it will match the project `big` but not any longer project name like `bigtask`.
 
 ## Context Match
 
 * The symbol `@` introduces a context match.  By itself, the `@` matches any todo with a context.
-* `@ho` will match any todo with a context that begins with the letters `ho`.
+* `@ho` will match any todo with a context that contains the sub-string `ho`.
 * `@"home"` or `@home"` specifies an exact match, so it will match the context `home` but not any longer context name like `homeland`.
 
 ## Due Date Comparison
@@ -91,7 +91,7 @@ paint the house +bigtask
 
 ## Searching for Projects and Contexts
 
-You can type a `+` to begin searching for a project.  As you type, you should see all projects that begin with the letters you have typed so far.  After you type `?+bi` you would see the following matches:
+You can type a `+` to begin searching for a project.  As you type, you should see all projects that contain the letters you have typed so far.  After you type `?+bi` you would see the following matches:
 
 ```
 pay the rent due:2021-06-30 rec:+1m +bills @computer
@@ -111,7 +111,7 @@ In case you want to match exact project names, not just the prefix, you can use 
 add a new feature to sleek +improvement +sleek +big
 ```
 
-The same rules apply to matching contexts, just substituting `@` instead of `+`.  For example, if you type `?@co` the following tasks will match:
+The same rules apply to matching contexts, just substituting `@` instead of `+`.  For example, if you type `?@om` the following tasks will match:
 
 ```
 pay the rent due:2021-06-30 rec:+1m +bills @computer
