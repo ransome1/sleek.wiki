@@ -52,71 +52,39 @@ Each of these will be described in more detail in the following sections.
 ## Project Match
 
 * The symbol `+` introduces a project match.  By itself, the `+` matches any todo with a project.
-* `+bi` will match any todo with a project that contains the sub-string `bi`.
+* `+bi` will match any todo with a project that contains the sub-string `bi`, eg: it will match projects `+bills` and `+ambitious`.
 * `+"big"` or `+big"` specifies an exact match, so it will match the project `big` but not any longer project name like `bigtask`.
+* if your project name contains parentheses, you will need to match it exactly with the quote syntax, eg: `+"project(A)".
 
 ## Context Match
 
 * The symbol `@` introduces a context match.  By itself, the `@` matches any todo with a context.
 * `@ho` will match any todo with a context that contains the sub-string `ho`.
 * `@"home"` or `@home"` specifies an exact match, so it will match the context `home` but not any longer context name like `homeland`.
+* if your context name contains parentheses, you will need to match it exactly with the quote syntax, eg: `@my(main)place`.
 
 ## Due Date Comparison
 
-to be written
+* due dates can be tested using the keyword `due`.  By itself, `due` is true if the todo has a due date.
+* `due` followed by a comparison operator (`==`, `=`, `!=`, `<`, `<=`, `>`, or `>=`) and a DATE will test against specific dates.  DATE can
+  be an ISO date string (YYYY-MM-DD) or the keywords `today`, `tomorrow`, or `yesterday`.  Examples: `due <= 2021-08-14`, `due = today`.
+* You can also add or subtract an INTERVAL to/from a DATE.  The intervals are the same ones used in the recurrence expressions: an integer followed by one of `dbwmy`.  Example: `due > tomorrow-2w`.
+* a due date prefix match expression consists of `due:` immediately followed by the date string.  The date string may be an ISO date or the first part of an ISO date.  Examples: `due:2021-06-28` will match a due date of exactly 2021-06-28, so that is the same effect as `due == 2021-06-28`.  However, `due:2021` will match any due date in 2021, which is the same effect as `due >= 2021-01-01 and due <= 2021-12-31`.
 
 ## Priority Comparison
 
-The expression `priority` will match any todo with a priority, and the expression `priority <= B` will match any todo with priority A or B.  You can also use the `==`, `!=`, `<`, `>`, or `>=` operators, and any letter from `A` to `Z`.
-
-to be written
+* `priority` will match any todo with a priority, and the expression `priority <= B` will match any todo with priority A or B.  You can also use the `==`, `=`, `!=`, `<`, `>`, or `>=` operators, and any letter from `A` to `Z` to form a comparison.
+* `pri` can be used as an abbreviation for `priority`.
+* the alternate form `(B)` can be used as an equivalent to `pri == B`.
 
 ## Literal Text Match
 
-to be written
+* if sleek can't parse your search string as a filter expression, it will default to doing a literal text match of your search against the string form of each todo.
+* you can add a literal text match to a filter expression by surrounding it with quotes, either double quotes or single quotes.  Examples: `"this text must be in the todo`", `'single quotes'`, `+bill and "some words"`.
 
 ## Regular Expression Match
 
-to be written
-
-## More Examples
-
-For the examples below, assume that you have the following lines in your todo.txt file:
-
-```
-pay the rent due:2021-06-30 rec:+1m +bills @computer
-add a new feature to sleek +improvement +sleek +big
-buy some fresh+big carrots @grocery due:2021-07-15
-paint the house +bigtask
-```
-
-## Searching for Projects and Contexts
-
-You can type a `+` to begin searching for a project.  As you type, you should see all projects that contain the letters you have typed so far.  After you type `?+bi` you would see the following matches:
-
-```
-pay the rent due:2021-06-30 rec:+1m +bills @computer
-add a new feature to sleek +improvement +sleek +big
-paint the house +bigtask
-```
-
-Note that the word `big` in the "carrots" todo was not matched.  With the plus sign, only projects will match.  If you type one more letter to get `?+bil`, you would see the following matches:
-
-```
-pay the rent due:2021-06-30 rec:+1m +bills @computer
-```
-
-In case you want to match exact project names, not just the prefix, you can use a `"`.  For example, if you want to match the project `big` but not `bigtask`, you could type `?+big"` (or `?+"big"` if you like).
-
-```
-add a new feature to sleek +improvement +sleek +big
-```
-
-The same rules apply to matching contexts, just substituting `@` instead of `+`.  For example, if you type `?@om` the following tasks will match:
-
-```
-pay the rent due:2021-06-30 rec:+1m +bills @computer
-```
+* a regular expression is delimited by slashes, for example: `/[0-9]+/` will match any sequence of digits.  It is matched against the string form of the todo using JavaScript regular expression syntax.  For example, `due < today and / rec:+?[0-9]+[dbwmy]/` could be used to look for todos with a recurrence value that are due before today.
 
 
 
