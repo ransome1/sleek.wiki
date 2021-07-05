@@ -1,23 +1,24 @@
 # Overview
 
-This page describes an *advanced search* feature which can be used in the sleek search bar (and perhaps in other ways in the future).  You begin an advanced search by typing `?` as the first symbol in the search bar. Once you have typed the `?`, you will be using *filter expressions* in the search bar, rather than the exact text match that normally happens without the `?`.  The remainder of this page describes the filter expressions in detail.
+This page describes an *advanced search* feature which can be used in the sleek search bar (and perhaps in other ways in the future). If the text you type in the search bar is not a well-formed filter expression, sleek will try to search for exactly what you typed as a literal string match.  The remainder of this page describes the filter expressions in detail.
 
 # Quick Start
 
 Here are some examples of filter expressions that you can type.  Go ahead and experiment on your own!
 
 ```
-?+bills and due < tomorrow
-? priority==A and due and +
-?"some words in the todo" and +bugs
-?@home or (@work and priority < C and due < today+3b)
-?@home and +bills
-?not complete and !+
++bills and due < tomorrow
+pri=A and due and +
+(A) or due:2021-06
+"some words in the todo" and +bugs
+@home or (@work and priority < D and due < today+3b)
+@home and +bills
+not complete and !+
 ```
 The `+` begins a project name and the `@` begins a context name, just as in a todo.txt task.
 The `"` string lets you specify a literal text match on the text of the todo.  You can also use a single-quoted string, or even a JavaScript regular expression like `/[a-zA-Z][0-9]+.*/`.
 
-Don't be concerned if you see no matches while you are typing your filter expression.  If the filter expression is not syntactically correct, there will be no matches.  For instance if you type a `(` then you won't see any matches until you type the closing `)` to complete the expression.
+Don't be concerned if you see no matches while you are typing your filter expression.  If the filter expression is not syntactically correct, there may be no matches until you complete the expression.  Sleek will try to keep the last valid query if you continue to type.  So for instance, if you type `+bills and pr` that is not valid, but sleek will continue to show the result of the expression `+bills` until you reach another valid query like `+bills and pri > A`.  (This could be a little confusing or surprising, and we are working on ideas to give you more feedback about the query as you type it.)
 
 The remainder of this page goes through all of the features of the filter expression language in detail.  You don't necessarily have to read any or all of this to use the filter expressions, but all of the details should be here if you need to know them.
 
