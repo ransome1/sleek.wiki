@@ -61,7 +61,7 @@ Each of these will be described in more detail in the following sections.
 * The symbol `@` introduces a context match.  By itself, the `@` matches any todo with a context.
 * `@ho` will match any todo with a context that contains the sub-string `ho`.
 * `@"home"` or `@home"` specifies an exact match, so it will match the context `home` but not any longer context name like `homeland`.
-* if your context name contains parentheses, you will need to match it exactly with the quote syntax, eg: `@my(main)place`.
+* if your context name contains parentheses, you will need to match it exactly with the quote syntax, eg: `@"my(main)place"`.
 
 ## Due Date Comparison
 
