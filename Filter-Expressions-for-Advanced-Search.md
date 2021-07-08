@@ -54,7 +54,7 @@ Each of these will be described in more detail in the following sections.
 * The symbol `+` introduces a project match.  By itself, the `+` matches any todo with a project.
 * `+bi` will match any todo with a project that contains the sub-string `bi`, eg: it will match projects `+bills` and `+ambitious`.
 * `+"big"` or `+big"` specifies an exact match, so it will match the project `big` but not any longer project name like `bigtask`.
-* if your project name contains parentheses, you will need to match it exactly with the quote syntax, eg: `+"project(A)".
+* if your project name contains parentheses, you will need to match it exactly with the quote syntax, eg: `+"project(A)"`.
 
 ## Context Match
 
@@ -84,7 +84,7 @@ Each of these will be described in more detail in the following sections.
 
 ## Regular Expression Match
 
-* a regular expression is delimited by slashes, for example: `/[0-9]+/` will match any sequence of digits.  It is matched against the string form of the todo using JavaScript regular expression syntax.  For example, `due < today and / rec:+?[0-9]+[dbwmy]/` could be used to look for todos with a recurrence value that are due before today.
+* a regular expression is delimited by slashes, for example: `/[0-9]+/` will match any sequence of digits.  It is matched against the string form of the todo using JavaScript regular expression syntax.  For example, `due < today and / rec:+?[0-9]*[dbwmy]/` could be used to look for todos with a recurrence value that are due before today.
 
 
 
