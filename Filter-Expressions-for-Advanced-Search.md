@@ -69,7 +69,15 @@ Each of these will be described in more detail in the following sections.
 * `due` followed by a comparison operator (`==`, `=`, `!=`, `<`, `<=`, `>`, or `>=`) and a DATE will test against specific dates.  DATE can
   be an ISO date string (YYYY-MM-DD) or the keywords `today`, `tomorrow`, or `yesterday`.  Examples: `due <= 2021-08-14`, `due = today`.
 * You can also add or subtract an INTERVAL to/from a DATE.  The intervals are the same ones used in the recurrence expressions: an integer followed by one of `dbwmy`.  Example: `due > tomorrow-2w`.
-* a due date prefix match expression consists of `due:` immediately followed by the date string.  The date string may be an ISO date or the first part of an ISO date.  Examples: `due:2021-06-28` will match a due date of exactly 2021-06-28, so that is the same effect as `due == 2021-06-28`.  However, `due:2021` will match any due date in 2021, which is the same effect as `due >= 2021-01-01 and due <= 2021-12-31`.
+* a due date *prefix match* expression consists of `due:` immediately followed by the date string.  The date string may be an ISO date or the first part of an ISO date.  Examples: `due:2021-06-28` will match a due date of exactly 2021-06-28, so that is the same effect as `due == 2021-06-28`.  However, `due:2021` will match any due date in 2021, which is the same effect as `due >= 2021-01-01 and due <= 2021-12-31`.
+
+## Threshold Date Comparison
+
+* `t:` (threshold) dates can be tested using the keyword `t`.  By itself, `t` is true if the todo has a threshold date.
+* `t` followed by a comparison operator (`==`, `=`, `!=`, `<`, `<=`, `>`, or `>=`) and a DATE will test against specific dates.  DATE can
+  be an ISO date string (YYYY-MM-DD) or the keywords `today`, `tomorrow`, or `yesterday`.  Examples: `t <= 2021-08-14`, `t = today`.
+* You can also add or subtract an INTERVAL to/from a DATE.  The intervals are the same ones used in the recurrence expressions: an integer followed by one of `dbwmy`.  Example: `t > tomorrow-2w`.
+* a threshold date *prefix match* expression consists of `t:` immediately followed by the date string.  The date string may be an ISO date or the first part of an ISO date.  Examples: `t:2021-06-28` will match a threshold date of exactly 2021-06-28, so that is the same effect as `t == 2021-06-28`.  However, `t:2021` will match any threshold date in 2021, which is the same effect as `t >= 2021-01-01 and t <= 2021-12-31`.
 
 ## Priority Comparison
 
