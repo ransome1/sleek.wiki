@@ -13,6 +13,9 @@ Borrowed from https://github.com/benrhughes/todotxt.net
 | Open todo.txt  | Ctrl + O  | CMD + O |
 | Create todo.txt  | Ctrl + C  | CMD + C |
 | Show help | ? | ? |
+| Switch to specific file | [1 - 9] | [1 - 9] |
+| Switch to next file | Ctrl + Tab | CMD + Tab |
+| Switch to previous file | Ctrl + Shift + Tab | CMD + Shift + Tab |
 | Print current view | Ctrl + P | CMD + P |
 
 #### Only while adding/edting todos
