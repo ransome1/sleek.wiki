@@ -17,6 +17,7 @@ Borrowed from https://github.com/benrhughes/todotxt.net
 | Switch to next file | Ctrl + Tab | CMD + Tab |
 | Switch to previous file | Ctrl + Shift + Tab | CMD + Shift + Tab |
 | Print current view | Ctrl + P | CMD + P |
+| Close tab or window (when there is only one tab)  | Ctrl + W  | CMD + W  |
 
 #### Only while adding/edting todos
 | Function  | Windows & Linux | MacOS |
