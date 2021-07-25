@@ -3,7 +3,8 @@ Borrowed from https://github.com/benrhughes/todotxt.net
 | ------------- | ------------- | ------------- |
 | Add a new todo  | N  | N  |
 | Find  | F  | F |
-| Toggle completed todo  | H  | H |
+| Toggle completed todos  | H  | H |
+| Toggle deferred todos  | T  | T |
 | Show filters  | B  | B |
 | Archive todos  | A  | A |
 | Toggle dark mode  | D  | D |
