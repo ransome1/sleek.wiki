@@ -1,4 +1,4 @@
-Borrowed from https://github.com/benrhughes/todotxt.net
+Roughly based on https://github.com/benrhughes/todotxt.net
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | N  | N  |
