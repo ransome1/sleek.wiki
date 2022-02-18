@@ -4,7 +4,7 @@ These preferences can be changed in `user-preferences.json` which is located in 
 ### Append start date on todo creation
 Per default sleek will append a start date (today's date) to a new todo. Setting this to false will prevent this.
 
-`appendStartDate`: Boolean (default: true)
+`appendStartDate`: Boolean (default: false)
 
 ## Custom variables
 Custom variables can be set to overwrite sleeks default behaviour.
