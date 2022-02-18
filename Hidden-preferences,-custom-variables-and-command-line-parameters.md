@@ -1,3 +1,12 @@
+## Hidden preferences
+These preferences can be changed in `user-preferences.json` which is located in your user data folder. For example on a Mac this is in `/home/$USER/Application Support/sleek`
+
+### Append start date on todo creation
+Per default sleek will append a start date (today's date) to a new todo. Setting this to false will prevent this.
+
+`appendStartDate`: Boolean (default: true)
+
+## Custom variables
 Custom variables can be set to overwrite sleeks default behaviour.
 ### Custom files
 `SLEEK_CUSTOM_FILE`: If set to a file path (e.g. `/home/$USER/todo.txt`) sleek will be forced to use this file only. Manual changes using the GUI will be ignored. Also will this file be added to the persisted files in the `user-preferences.json` file.
