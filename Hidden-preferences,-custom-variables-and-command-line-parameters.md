@@ -6,8 +6,12 @@ Per default sleek will append a start date (today's date) to a new todo. Setting
 
 `appendStartDate`: Boolean (default: false)
 
-## Custom variables
-Custom variables can be set to overwrite sleeks default behaviour.
+### Auto update for AppImage container of sleek
+If you use the AppImage of sleek, this feature will check if there are new releases on app start. Set this to `false` if you don't wish sleek to automatically update.
+`autoUpdate`: Boolean (default: true)
+
+## Custom environment variables
+Custom environment variables can be set to overwrite sleeks default behaviour.
 ### Custom files
 `SLEEK_CUSTOM_FILE`: If set to a file path (e.g. `/home/$USER/todo.txt`) sleek will be forced to use this file only. Manual changes using the GUI will be ignored. Also will this file be added to the persisted files in the `user-preferences.json` file.
 
