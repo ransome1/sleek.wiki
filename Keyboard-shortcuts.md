@@ -11,23 +11,30 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Settings  | ,  | , |
 | Reset filters and search | 0 | 0 |
 | Reload todo list | . or F5 | . or F5 |
+| Print current view | Ctrl + P | CMD + P |
 | Open todo.txt  | Ctrl + O  | CMD + O |
-| Create todo.txt  | Ctrl + C  | CMD + C |
+| Copy all todos into clipboard  | Ctrl + C  | CMD + C |
 | Show help | ? | ? |
 | Switch to specific file | [1 - 9] | [1 - 9] |
-| Switch to next file | Ctrl + Tab | CMD + Tab |
-| Switch to previous file | Ctrl + Shift + Tab | CMD + Shift + Tab |
-| Print current view | Ctrl + P | CMD + P |
+| Switch to next file | Ctrl + Tab | Ctrl + Tab |
+| Switch to previous file | Ctrl + Shift + Tab | Ctrl + Shift + Tab |
 | Close tab or window (when there is only one tab)  | Ctrl + W  | CMD + W  |
 
-#### Only while adding/edting todos
+#### When a todo is selected
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
-| Set priority  | Alt + [A-Z]  | Alt + [A-Z] |
-| Increase priority  | Alt + Up  | Alt + Up |
-| Decrease priority  | Alt + Down  | Alt + Down |
-| Remove priority  | Alt + Right/Left  | Alt + Right/Left |
-| Increase priority  | Ctrl + Alt + Up  | CMD + Alt + Up |
-| Decrease priority  | Ctrl + Alt + Down  | CMD + Alt + Down |
-| Remove priority  | Ctrl + Alt + Right/Left  | CMD + Alt + Right/Left |
+| Edit  | Enter  | Enter |
+| Mark as complete  | X  | X |
+| Open context  | Right  | Right |
+
+#### While adding/edting todos
+| Function  | Windows & Linux | MacOS |
+| ------------- | ------------- | ------------- |
+| Set priority  | Alt + Windows + [A-Z]  | Alt + command + [A-Z] |
+| Increase priority  | Alt + Windows + Up  | Alt + command + Up |
+| Decrease priority  | Alt + Windows + Down  | Alt + command + Down |
+| Remove priority  | Alt + Windows + Right/Left  | Alt + command + Right/Left |
+| Increase due date  | Ctrl + Alt + Up  | Ctrl + Alt + Up |
+| Decrease due date  | Ctrl + Alt + Down  | Ctrl + Alt + Down |
+| Remove due date  | Ctrl + Alt + Right/Left  | Ctrl + Alt + Right/Left |
 | Save todo  | Ctrl + Enter  | CMD + Enter |
