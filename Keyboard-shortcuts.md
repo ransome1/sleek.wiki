@@ -24,6 +24,7 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Edit  | Enter  | Enter |
+| Delete  | Backspace and Delete  | Backspace and Delete |
 | Mark as complete  | X  | X |
 | Open context  | Right  | Right |
 
