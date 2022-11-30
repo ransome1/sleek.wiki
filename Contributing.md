@@ -1,6 +1,4 @@
-# Contributing
-
-### Translate sleek into a missing language or reword existing languages
+## Translate sleek into a missing language or reword existing languages
 Let's assume you want to contribute a new language. A good way to do so is
 - Fork sleek on Github
 - Checkout the current master branch
