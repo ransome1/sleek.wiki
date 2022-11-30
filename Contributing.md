@@ -1,4 +1,5 @@
-## Translate sleek into a missing language or reword existing languages
+# Translate sleek into a missing language or rework existing languages
+## Adding a new language
 Let's assume you want to contribute a new language. A good way to do so is
 - Fork sleek on Github
 - Checkout the current master branch
@@ -8,4 +9,10 @@ Let's assume you want to contribute a new language. A good way to do so is
 - Do the translations and save the file
 - Append the language abbreviation to the `supportedLngs` array: `src/configs/i18next.config.js`
 - Append the language to the `friendlyLanguageName` object: `src/js/content.mjs`
+- Create a pull request
+
+## Reworking an existing language
+- Fork sleek on Github
+- Checkout the current master branch
+- Start working in your language's translation file: `src/locales/${LANGUAGE YOU WANT TO IMPROVE}/translation.json`
 - Create a pull request
