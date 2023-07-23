@@ -39,3 +39,12 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Decrease due date  | Ctrl + Alt + Down  | Ctrl + Alt + Down |
 | Remove due date  | Ctrl + Alt + Right/Left  | Ctrl + Alt + Right/Left |
 | Save todo  | Ctrl + Enter  | CMD + Enter |
+
+## v2.x
+| Function  | Windows & Linux | MacOS |
+| ------------- | ------------- | ------------- |
+| Add a new todo  | Ctrl + N  | Cmd + N  |
+| Find  | Ctrl + F  | Cmd + F |
+| Toggle filter drawer | Ctrl + B  | Cmd + B |
+| Open file | Ctrl + O  | Cmd + O |
+| Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
