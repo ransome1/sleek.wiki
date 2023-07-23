@@ -41,6 +41,7 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Save todo  | Ctrl + Enter  | CMD + Enter |
 
 ## v2.x
+### General
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | Cmd + N  |
@@ -48,3 +49,18 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Toggle filter drawer | Ctrl + B  | Cmd + B |
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
+
+### Todo list
+| Function  | Windows & Linux | MacOS |
+| ------------- | ------------- | ------------- |
+| Open todo (when row is selected) | Enter  | Enter |
+| Move up & down todo list (when list is focused) | Arrow Up/Down  | Arrow Up/Down |
+| Select buttons in row (when list is focused) | Arrow Right/Left  | Arrow Right/Left |
+
+### Todo dialog
+
+| Function  | Windows & Linux | MacOS |
+| ------------- | ------------- | ------------- |
+| Save todo (when text field is focused) | Enter  | Enter |
+| Move through filters (when filter suggestions are visible) | Arrow Up/Down  | Arrow Up/Down |
+| Add selected filter to text field (when filter suggestions are visible) | Enter  | Enter |
