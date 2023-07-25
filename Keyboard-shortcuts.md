@@ -41,7 +41,7 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Save todo  | Ctrl + Enter  | CMD + Enter |
 
 ## v2.x
-### Application wider
+### Application wide
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | Cmd + N  |
