@@ -41,12 +41,13 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Save todo  | Ctrl + Enter  | CMD + Enter |
 
 ## v2.x
-### General
+### Application wider
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | Cmd + N  |
 | Find  | Ctrl + F  | Cmd + F |
 | Toggle filter drawer | Ctrl + B  | Cmd + B |
+| Open file | Ctrl + H  | Ctrl + H |
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
 
