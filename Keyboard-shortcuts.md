@@ -46,10 +46,16 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | Cmd + N  |
 | Find  | Ctrl + F  | Cmd + F |
-| Toggle filter drawer | Ctrl + B  | Cmd + B |
+| Toggle completed | Ctrl + H  | Cmd + H |
+| Reset search and filters | Ctrl + 0  | Cmd + 0 |
+| Archive completed todos | Ctrl + Alt + A  | Ctrl + Alt + A |
 | Open file | Ctrl + H  | Ctrl + H |
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
+| Open settings | Ctrl + .  | Cmd + . |
+| Hide window | Ctrl + D  | Cmd + H |
+| Toggle drawer | Ctrl + B  | Cmd + B |
+| Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
 
 ### Todo list
 | Function  | Windows & Linux | MacOS |
