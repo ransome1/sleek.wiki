@@ -56,6 +56,7 @@ Roughly based on https://github.com/benrhughes/todotxt.net
 | Hide window | Ctrl + D  | Cmd + H |
 | Toggle drawer | Ctrl + B  | Cmd + B |
 | Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
+| Toggle theme | Ctrl + Alt + D  | Ctrl + Alt + D |
 
 ### Todo list
 | Function  | Windows & Linux | MacOS |
