@@ -5,5 +5,5 @@ sleek utilizes configuration files for the permanent storage of data on the hard
 
 Here you will find 3 files:
 - `config.json` (User configuration)
-- `customStyles.css` (Custom CSS styling)
+- `customStyles.css` ([Custom CSS styling](https://github.com/ransome1/sleek/wiki/Custom-CSS))
 - `filters.json` (Saved filters)
