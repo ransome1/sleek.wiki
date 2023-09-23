@@ -57,9 +57,10 @@ Before starting work on sleek, we recommend reviewing the GitHub Issue backlog t
 
 To set up the development environment and run sleek locally, follow these steps:
 
-1. Clone the repository: `git clone https://github.com/your-username/sleek.git`
+1. Clone the repository: `git clone https://github.com/ransome1/sleek.git`
 2. Install project dependencies: `npm install`
-3. Start the development server: `npm start`
+4. Create pegjs file: `npm run peggy` (needed for [advanced search](https://github.com/ransome1/sleek/wiki/Filter-Expressions-for-Advanced-Search))
+4. Start the development server: `npm start`
 
 ## Testing
 
