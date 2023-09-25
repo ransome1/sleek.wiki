@@ -4,3 +4,4 @@
 - [Contributing Guidelines](https://github.com/ransome1/sleek/wiki/Contributing-Guidelines)
 - [Custom CSS](https://github.com/ransome1/sleek/wiki/Custom-CSS)
 - [Deferred todos (t:)](https://github.com/ransome1/sleek/wiki/Deferred-todos-(t:))
+- [Features](https://github.com/ransome1/sleek/wiki/Features)
