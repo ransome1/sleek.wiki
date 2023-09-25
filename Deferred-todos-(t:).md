@@ -1,5 +1,4 @@
-
-# Overview
+## Overview
 
 Todo.txt [format](https://github.com/todotxt/todo.txt) does not specify standard way of deferring tasks. However many todo.txt tools support this functionality as an extension relying on `t` attribute. [Simpletask](https://github.com/mpcjanssen/simpletask-android) and [topydo](https://github.com/topydo/topydo) may serve here as examples.
 
@@ -7,16 +6,16 @@ Abbreviation `t` comes probably from _visibility __threshold__ date_. It's purpo
 
 Defer date may be [defined](https://support.omnigroup.com/documentation/omnifocus/mac/3.11/en/glossary/#glossary) as _a date assigned to an item that you don’t want to (or can’t) consider for completion until later_.
 
-# Examples
+## Examples
 
-## One-offs
+### One-offs
 
 Deferred items may be used for one-off tasks or reminders to keep things off your mind. They may give you nudge of attention well in advance of any due dates.
 
     2021-07-12 decide about changing insurance company t:2021-09-15
     2021-07-12 consider: starting project XYZ t:2021-07-25
 
-## Recurrence
+### Recurrence
 
 Similarly to due dates, deferred items may specify recurrence intervals. (See [Recurring-todos](Recurring-todos.md) for `rec:` syntax). This helps you automate maintenance of items in your todo.txt system that reoccur in your life on some regular basis.
 
@@ -33,7 +32,7 @@ You can also define _strict recurrence_ in which case interval is added to assig
     2021-07-12 perform weekly review t:2021-07-16 rec:+7d
     2021-07-12 Renew car insurance t:2021-05-15 rec:+1y
 
-## Recurrence with due dates
+### Recurrence with due dates
 
 _Sleek_ allows combining defer dates with due dates. _strict_ and _non-strict_ cases are deliberately handled differently.
 Note however that other _todo.txt_ tools may have this logic implemented differently or not implemented at all.
@@ -56,7 +55,7 @@ Completing this item on 2021-04-15 results in:
 
 ```
 
-### Non-strict mode
+#### Non-strict mode
 
 For non-strict mode there's some intricacy:
 * `due` and `t` are first used to calculate number of days between the date task should appear on the list and the date it's due
@@ -79,7 +78,7 @@ Completing this item on 2021-07-13 results in:
 ```
 
 
-# Other terms and GTD 
+## Other terms and GTD 
 
 In some places _visibility threshold date_ / `t` may be referred to as _start date_ or _tickler date_. This is somewhat inaccurate:
 * _start date_,  _do date_ or _schedule date_ imply a "day-specific action" (using GTD vocabulary - _things you need to do sometime on a certain day, but not necessarily at a specific time_)
