@@ -25,3 +25,6 @@ User-friendly date descriptions, such as 'tomorrow,' 'next Tuesday,' or 'end of 
 
 ## Recurrences
 If you wish to create a recurring todo, you must define the recurrence interval using the `rec:` attribute, such as `rec:d` for daily recurrence. In the sleek user interface, you can easily set the rec: attribute using provided controls, or alternatively, manually include it in the todo text. Available values include `d` (daily), `b` (business days), `w` (weekly), `m` (monthly), and `y` (annually). You can also specify a custom interval, like <strong>rec:3m</strong> for every 3 months. [Explore further details on recurring todos in sleek here](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:)).
+
+## Pomodoro timer
+The [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique) is a time management strategy that enhances productivity by dividing work into concentrated sessions, usually lasting 25 minutes each, referred to as Pomodoros, followed by brief 5-minute pauses. You choose a task, set a timer, and fully engage in it until the timer signals a break. In sleek, you can track the Pomodoros dedicated to a specific task using the `pm:` extension. For instance, `pm:4` signifies that you've already completed four 25-minute intervals on this particular todo.
