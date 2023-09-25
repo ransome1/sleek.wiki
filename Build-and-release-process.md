@@ -1,3 +1,12 @@
+## Build sleek from source code
+1. Setup <a href="https://docs.github.com/en/github/getting-started-with-github/set-up-git" target="blank">Git</a> and <a href="https://nodejs.org/" target="blank">node.js</a>.
+2. Clone sleek `git clone https://github.com/ransome1/sleek.git` and cd into sleek's directory
+3. Install dependencies `npm install`
+4. Build and package sleek `npm run package`
+5. The binaries will be placed in the working directory, in a subfolder named `release/build`
+
+## Build and release using the GitHub workflow
+
 This page is relevant only for collaborators with sufficient permissions to this repository.
 
 The process of building and releasing sleek to Github is fully automated, using Github actions (if you care for the details here is the workflow script: https://github.com/ransome1/sleek/blob/main/.github/workflows/github-ci.yml).
