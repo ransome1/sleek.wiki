@@ -18,7 +18,7 @@ If the due date is set for today or a date in the past, it will be highlighted i
 When activated in sleeks settings, start dates will be appended to your todos, setting those equal to the creation dates by default. Should you wish to modify it, locate the first date in your todo, typically positioned just after the priority tag.
 
 ### Threshold dates
-...
+https://github.com/ransome1/sleek/wiki/Deferred-todos-(t:)
 
 ### Friendly/speaking date names
 User-friendly date descriptions, such as 'tomorrow,' 'next Tuesday,' or 'end of February,' will be transformed into correctly formatted dates. You can refer to a [comprehensive list](https://sugarjs.com/dates/#/Parsing) of available friendly date options here.
