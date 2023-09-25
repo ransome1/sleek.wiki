@@ -12,7 +12,7 @@ Keep in mind that both projects and contexts should be written as single words w
 ### Due dates
 Todos that have due dates will be prioritized higher on your list. As the due date approaches, they will ascend in the sorting order.
 
-If the due date is set for today or a date in the past, it will be highlighted in red and remain at the top of your list. To incorporate a due date, simply append 'due:' followed by the desired date format (e.g., due:2021-03-07). Alternatively, you can use the date picker, which will handle the formatting for you.
+If the due date is set for today or a date in the past, it will be highlighted in red and remain at the top of your list. To incorporate a due date, simply append 'due:' followed by the desired date format (e.g., `due:2021-03-07`). Alternatively, you can use the date picker, which will handle the formatting for you.
 
 ### Creation dates
 When activated in sleeks settings, start dates will be appended to your todos, setting those equal to the creation dates by default. Should you wish to modify it, locate the first date in your todo, typically positioned just after the priority tag.
