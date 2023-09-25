@@ -1,4 +1,3 @@
-### sleek's features
 * Uses existing todo.txt files or creates new ones
 * Add and search for todos by
   - priority
