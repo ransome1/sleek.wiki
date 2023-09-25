@@ -46,7 +46,7 @@ We welcome pull requests for bug fixes, enhancements, or new features. To contri
 4. Ensure that your code and tests pass by running `npm test`.
 5. Commit your changes using [proper commit guidelines](#commit-guidelines).
 6. Push your branch to your forked repository.
-7. Open a pull request against the main repository's `master` branch.
+7. Open a pull request against the main repository's `main` branch.
 8. Provide a clear description of your changes and the problem they solve.
 
 We will review your pull request as soon as possible. Your contributions are greatly appreciated!
