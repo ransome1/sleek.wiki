@@ -95,6 +95,7 @@ When making commits, please follow these guidelines:
 - Keep the subject line short and concise (preferably 50 characters or less).
 - Provide additional details in the body if needed.
 - Reference relevant issues or pull requests in the commit message if applicable.
+- Inform the maintainer if you've integrated dependencies that require acknowledgment.
 
 Example:
 ```
