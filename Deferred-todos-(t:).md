@@ -55,7 +55,7 @@ Completing this item on 2021-04-15 results in:
 
 ```
 
-#### Non-strict mode
+### Non-strict mode
 
 For non-strict mode there's some intricacy:
 * `due` and `t` are first used to calculate number of days between the date task should appear on the list and the date it's due
