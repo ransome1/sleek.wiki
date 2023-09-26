@@ -24,7 +24,7 @@ Upon marking a task as complete in sleek, it will automatically add the completi
 https://github.com/ransome1/sleek/wiki/Deferred-todos-(t:)
 
 ### Friendly/speaking date names
-User-friendly date descriptions, such as `tomorrow`, `next Tuesday`, or `end of February`, will be transformed into correctly formatted dates. This work for threshold dates `t:in one week` and due dates `due:tomorrow`. The conversion can be deactivated in settings. You can refer to a [comprehensive list](https://sugarjs.com/dates/#/Parsing) of available friendly date options here.
+User-friendly date descriptions, such as `tomorrow`, `next Tuesday`, or `end of February`, will be transformed into correctly formatted dates. This works for threshold dates `t:in one week` and due dates `due:tomorrow`. The conversion can be deactivated in settings. You can refer to a [comprehensive list](https://sugarjs.com/dates/#/Parsing) of available friendly date options.
 
 ## Recurrences
 If you wish to create a recurring todo, you must define the recurrence interval using the `rec:` attribute, such as `rec:d` for daily recurrence. In the sleek user interface, you can easily set the rec: attribute using provided controls, or alternatively, manually include it in the todo text. Available values include `d` (daily), `b` (business days), `w` (weekly), `m` (monthly), and `y` (annually). You can also specify a custom interval, like <strong>rec:3m</strong> for every 3 months. [Explore further details on recurring todos in sleek here](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:)).
