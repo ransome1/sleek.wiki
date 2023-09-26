@@ -40,3 +40,5 @@
   - Czech
   - Polish
   - Russian
+  - Korean
+  - Hindi
