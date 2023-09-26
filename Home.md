@@ -18,6 +18,7 @@
 * Inline autocomplete available for adding contexts and projects
 * Due dates, threshold dates, recurrences, pomodoros and priorities can be selected by built-in picker elements 
 * [Speaking dates can be entered for due and threshold dates](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#friendlyspeaking-date-names)
+* [Marking a recurring todo as complete, will create a new todo](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:))
 * Navigable via keyboard shortcuts
 * Due date notifications
 * Toggle between dark and light mode
