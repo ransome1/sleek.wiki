@@ -14,6 +14,7 @@ pri=A and due and +
 @home or (@work and priority < D and due < today+3b)
 @home and +bills
 not complete and !+
+due: < tomorrow
 ```
 The `+` begins a project name and the `@` begins a context name, just as in a todo.txt task.
 The `"` string lets you specify a literal text match on the text of the todo.  You can also use a single-quoted string, or even a JavaScript regular expression like `/[a-zA-Z][0-9]+.*/`.
