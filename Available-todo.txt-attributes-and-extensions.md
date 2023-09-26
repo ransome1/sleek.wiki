@@ -18,7 +18,7 @@ If the due date is set for today or a date in the past, it will be highlighted i
 When activated in sleeks settings, start dates will be appended to your todos, setting those equal to the creation dates by default. Should you wish to modify it, locate the first date in your todo, typically positioned just after the priority tag.
 
 ### Completion dates
-When you mark a task as complete, sleek will automatically append the completion date for that task, which equals to the day of completion. If the task didn't have a creation date previously, today's date will be assigned as its creation date during the completion process.
+Upon marking a task as complete in sleek, it will automatically add the completion date, which corresponds to the day it was completed. If the task didn't already have a creation date, sleek will assign today's date as the creation date during the completion process. To illustrate this, consider a todo such as `This todo will be marked as complete`. After marking it as complete on `2023-09-26`, it will be transformed into: `x 2023-09-26 2023-09-26 This todo will be marked as complete`. Another example: Marking `2023-09-01 This todo will be marked as complete` as complete will create `x 2023-09-26 2023-09-01 This todo will be marked as complete`.
 
 ### Threshold dates
 https://github.com/ransome1/sleek/wiki/Deferred-todos-(t:)
