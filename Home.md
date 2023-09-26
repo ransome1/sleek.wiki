@@ -17,6 +17,7 @@
 * Find todos using a sophisticated [advanced search](https://github.com/ransome1/sleek/wiki/Filter-Expressions-for-Advanced-Search) based on the todo.txt syntax
 * Inline autocomplete available for adding contexts and projects
 * Due dates, threshold dates, recurrences, pomodoros and priorities can be selected by built-in picker elements 
+* [Speaking dates can be entered for due and threshold dates](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#friendlyspeaking-date-names)
 * Navigable via keyboard shortcuts
 * Due date notifications
 * Toggle between dark and light mode
