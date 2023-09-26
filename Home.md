@@ -1,13 +1,40 @@
-## Table of Contents
-- [Available todo.txt attributes and extensions](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions)
-- [Build and release process](https://github.com/ransome1/sleek/wiki/Build-and-release-process)
-- [Contributing Guidelines](https://github.com/ransome1/sleek/wiki/Contributing-Guidelines)
-- [Custom CSS](https://github.com/ransome1/sleek/wiki/Custom-CSS)
-- [Deferred todos (t:)](https://github.com/ransome1/sleek/wiki/Deferred-todos-(t:))
-- [Features](https://github.com/ransome1/sleek/wiki/Features)
-- [Filter Expressions for Advanced Search](https://github.com/ransome1/sleek/wiki/Filter-Expressions-for-Advanced-Search)
-- [Hidden todos (h:)](https://github.com/ransome1/sleek/wiki/Hidden-todos-(h:))
-- [Keyboard shortcuts](https://github.com/ransome1/sleek/wiki/Keyboard-shortcuts)
-- [License and credit](https://github.com/ransome1/sleek/wiki/License-and-credit)
-- [Recurring todos (rec:)](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:))
-- [User data folder location](https://github.com/ransome1/sleek/wiki/User-data-folder-location)
+## sleek's features
+* Uses existing todo.txt files or creates new ones
+* File watcher scans todo.txt files for changes
+* Simultaneously manage multiple todo.txt files
+* Add and search for todos by
+  - [priority](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#priority)
+  - [contexts](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#contexts-and-projects)
+  - [projects](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#contexts-and-projects)
+  - [due date](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#due-dates)
+  - [creation date](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#creation-dates)
+  - [completion date](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#completion-dates)
+  - [recurrence (repeating todo)](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:))
+  - [threshold dates (deferred todos)](https://github.com/ransome1/sleek/wiki/Deferred-todos-(t:))
+  - [pomodoro intervals](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#pomodoro-timer)
+* Filter, sort, and group todos by all available attributes
+* Invert the sorting of each group
+* Find todos using a sophisticated [advanced search](https://github.com/ransome1/sleek/wiki/Filter-Expressions-for-Advanced-Search) based on the todo.txt syntax
+* Inline autocomplete available for adding contexts and projects
+* Due dates, threshold dates, recurrences, pomodoros and priorities can be selected by built-in picker elements 
+* Navigable via keyboard shortcuts
+* Due date notifications
+* Toggle between dark and light mode
+* Compact view and zoom available
+* Completed todos can be shown, hidden, and archived
+* Multiline todos can be created
+* Hyperlinks detected automatically
+* Language options
+  - English
+  - German
+  - Italian
+  - Spanish
+  - French
+  - Simplified Chinese
+  - Brazilian Portugese
+  - Japanese
+  - Turkish
+  - Hungarian
+  - Czech
+  - Polish
+  - Russian
