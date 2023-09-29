@@ -1,4 +1,4 @@
-## sleek's features
+## sleek (> 2.0) features
 * Uses existing todo.txt files or creates new ones
 * File watcher scans todo.txt files for changes
 * Simultaneously manage multiple todo.txt files
@@ -22,10 +22,7 @@
 * Navigable via keyboard shortcuts
 * Due date notifications
 * Toggle between dark and light mode
-* Compact view and zoom available
 * Completed todos can be shown, hidden, and archived
-* Multiline todos can be created
-* Hyperlinks detected automatically
 * Language options
   - English
   - German
