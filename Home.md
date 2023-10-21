@@ -16,6 +16,7 @@
 * Invert the sorting of each group
 * Find todos using a sophisticated [advanced search](https://github.com/ransome1/sleek/wiki/Filter-Expressions-for-Advanced-Search) based on the todo.txt syntax
 * Inline autocomplete available for adding contexts and projects
+* [Multi-line and bulk todo creation](https://github.com/ransome1/sleek/wiki/Multi%E2%80%90line-text-field)
 * Due dates, threshold dates, recurrences, pomodoros and priorities can be selected by built-in picker elements 
 * [Speaking dates can be entered for due and threshold dates](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#friendlyspeaking-date-names)
 * [Marking a recurring todo as complete, will create a new todo](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:))
