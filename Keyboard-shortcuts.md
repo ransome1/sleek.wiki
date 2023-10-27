@@ -22,6 +22,7 @@
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
 | Open todo (when row is selected) | Enter  | Enter |
+| Delete todo (when row is selected) | Ctrl + Backspace or Delete  | Cmd + Backspace or Delete |
 | Move up & down todo list (when list is focused) | Arrow Up/Down  | Arrow Up/Down |
 | Select buttons in row (when list is focused) | Arrow Right/Left  | Arrow Right/Left |
 | Mark todo as complete (when checkbox has focus) | Space  | Space |
