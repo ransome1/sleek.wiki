@@ -10,7 +10,7 @@
 | Open file | Ctrl + H  | Ctrl + H |
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
-| Open settings | Ctrl + .  | Cmd + . |
+| Open settings | Ctrl + ,  | Cmd + , |
 | Hide application window | Ctrl + D  | Cmd + H |
 | Toggle drawer | Ctrl + B  | Cmd + B |
 | Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
