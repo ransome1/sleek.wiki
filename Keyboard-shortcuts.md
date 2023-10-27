@@ -11,10 +11,11 @@
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
 | Open settings | Ctrl + .  | Cmd + . |
-| Hide window | Ctrl + D  | Cmd + H |
+| Hide application window | Ctrl + D  | Cmd + H |
 | Toggle drawer | Ctrl + B  | Cmd + B |
 | Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
 | Toggle theme | Ctrl + Alt + D  | Ctrl + Alt + D |
+| Close drawer | Escape  | Escape |
 
 ### Todo list
 
@@ -41,3 +42,4 @@
 | Save todo (when multi line text field is focused) | Ctrl + Enter  | Cmd + Enter |
 | Move through filters (when filter suggestions are visible) | Arrow Up/Down  | Arrow Up/Down |
 | Add selected filter to text field (when filter suggestions are visible) | Enter  | Enter |
+| Close dialog | Escape  | Escape |
