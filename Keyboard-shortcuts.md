@@ -24,6 +24,7 @@
 | Open todo (when row is selected) | Enter  | Enter |
 | Move up & down todo list (when list is focused) | Arrow Up/Down  | Arrow Up/Down |
 | Select buttons in row (when list is focused) | Arrow Right/Left  | Arrow Right/Left |
+| Mark todo as complete (when checkbox has focus) | Space  | Space |
 
 
 ### Search field
