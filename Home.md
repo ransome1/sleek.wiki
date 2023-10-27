@@ -21,7 +21,7 @@
 * [Speaking dates can be entered for due and threshold dates](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#friendlyspeaking-date-names)
 * [Marking a recurring todo as complete, will create a new todo](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:))
 * [Navigable with keyboard shortcuts](https://github.com/ransome1/sleek/wiki/Keyboard-shortcuts)
-* Due date notifications
+* [Due date notifications](https://github.com/ransome1/sleek/wiki/Notifications)
 * Toggle between dark and light mode
 * Completed todos can be shown, hidden, and archived
 * Language options
