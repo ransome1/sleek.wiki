@@ -1,8 +1,8 @@
 ## Build sleek from source code
-1. Setup [Git](https://docs.github.com/en/github/getting-started-with-github/set-up-git), [yarn](https://yarnpkg.com/) and [node.js](https://nodejs.org/).
-3. Clone sleek `git clone https://github.com/ransome1/sleek.git` and cd into sleek's directory
-4. Install dependencies `yarn`
-5. Build and package sleek `yarn run package`
+1. Install [Git](https://docs.github.com/en/github/getting-started-with-github/set-up-git), [yarn](https://yarnpkg.com/) and [node.js](https://nodejs.org/).
+3. Clone sleek with `git clone https://github.com/ransome1/sleek.git` and cd into sleek's directory
+4. Install dependencies with `yarn`
+5. Build and package sleek with `yarn run package`
 6. The binaries will be placed in the working directory, in a subfolder named `release/build`
 
 ## Build and release using the GitHub workflow
