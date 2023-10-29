@@ -3,7 +3,7 @@
 3. Clone sleek with `git clone https://github.com/ransome1/sleek.git` and cd into sleek's directory
 4. Install dependencies with `yarn`
 5. Build and package sleek with `yarn run package`
-6. The binaries will be placed in the working directory, in a subfolder named `release/build`
+6. The binaries will be placed in the working directory, in a subfolder named _release/build_
 
 ## Build and release using the GitHub workflow
 
