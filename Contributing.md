@@ -1,4 +1,5 @@
-Thank you for your interest in contributing to the sleek project! We welcome contributions from the community to help improve and enhance the project. To ensure a smooth collaboration, please review and follow these guidelines.
+## 👩🏾‍💻 Become a contributer
+We're actively inviting passionate contributors skilled in `React`, `TypeScript`, `Electron`, and `Jest/Playwright` to join our collaborative effort. The `develop` branch reflects the most recent progress. Here you'll find our roadmap: https://github.com/users/ransome1/projects/3.
 
 ## Table of Contents
 
@@ -16,7 +17,7 @@ Thank you for your interest in contributing to the sleek project! We welcome con
 
 ## Getting Started
 
-Before contributing, make sure you have the latest version of Node.js and npm installed on your system.
+Before contributing, make sure you have the latest version of Git, Node.js and yarn installed on your system.
 
 ## Contributing
 
@@ -41,7 +42,7 @@ We welcome pull requests for bug fixes, enhancements, or new features. To contri
 1. Fork the repository and create a new branch for your feature or bug fix.
 2. Make your changes in the new branch, adhering to the [coding guidelines](#coding-guidelines).
 3. Write tests using [Jest](https://jestjs.io/) to cover your changes.
-4. Ensure that your code and tests pass by running `npm test`.
+4. Ensure that your code and tests pass by running `yarn test`.
 5. Commit your changes using [proper commit guidelines](#commit-guidelines).
 6. Push your branch to your forked repository.
 7. Open a pull request against the main repository's `main` branch.
@@ -58,13 +59,13 @@ Before starting work on sleek, we recommend reviewing the GitHub Issue backlog t
 To set up the development environment and run sleek locally, follow these steps:
 
 1. Clone the repository: `git clone https://github.com/ransome1/sleek.git`
-2. Install project dependencies: `npm install`
-4. Build main and renderer once: `npm run build`
-4. Start the development server: `npm start`
+2. Install project dependencies: `yarn`
+4. Build main and renderer once: `yarn run build`
+4. Start the development server: `yarn start`
 
 ## Testing
 
-sleek uses [Jest](https://jestjs.io/) as the testing framework. To run tests, use the following command: `npm test`
+sleek uses [Jest](https://jestjs.io/) as the testing framework. To run tests, use the following command: `yarn test`
 
 To contribute to the testing efforts, consider the following:
 
