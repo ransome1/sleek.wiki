@@ -7,3 +7,4 @@ Here you will find 3 files:
 - `config.json` (User configuration)
 - `customStyles.css` ([Custom CSS styling](https://github.com/ransome1/sleek/wiki/Custom-CSS))
 - `filters.json` (Saved filters)
+- `notifiedTodoObjects.json` (Hashes of todos with the purpose of preventing duplicate notifications)
