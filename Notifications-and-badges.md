@@ -1,4 +1,4 @@
-sleek sends notifications based on due dates. If a todo has a due date set for today or tomorrow, sleek will deliver notifications to the user's operating system. A notification will be triggered daily for a todo with a due date falling within the range from today up to the specified threshold setting. The default threshold setting is 2, encompassing both today and tomorrow.
+sleek sends notifications based on due dates. If a todo has a due date set for today or tomorrow, sleek will deliver notifications to the user's operating system. A notification will be triggered daily for a todo with a due date falling within the range from today up to the specified notification threshold. The default notification threshold is 2, encompassing both today and tomorrow.
 
 If a todo's due date is in the past or if it's completed, sleek won't send a notification. Notifications are enabled by default but can be disabled in settings. Some operating systems may require specific permissions for sleek to send notifications.
 
