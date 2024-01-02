@@ -4,10 +4,10 @@
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | Cmd + N  |
 | Find  | Ctrl + F  | Cmd + F |
-| Toggle completed | Ctrl + H  | Cmd + H |
+| Toggle completed | Ctrl + H  | Ctrl + H |
 | Reset search and filters | Ctrl + 0  | Cmd + 0 |
 | Archive completed todos | Ctrl + Alt + A  | Ctrl + Alt + A |
-| Open file | Ctrl + H  | Ctrl + H |
+| Hide sleek | -  | Ctrl + H |
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
 | Open settings | Ctrl + ,  | Cmd + , |
@@ -36,12 +36,11 @@
 | Empty search field (when search field has value) | Escape  | Escape |
 | Hide search field (when search field has no value) | Escape  | Escape |
 
-### Todo dialog
+### Dialog
 
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
-| Save todo (when text field is focused) | Enter  | Enter |
-| Save todo (when multi line text field is focused) | Ctrl + Enter  | Cmd + Enter |
+| Save todo (when text field is focused) | Ctrl + Enter  | Cmd + Enter |
 | Move through filters (when filter suggestions are visible) | Arrow Up/Down  | Arrow Up/Down |
 | Add selected filter to text field (when filter suggestions are visible) | Enter  | Enter |
 | Close dialog | Escape  | Escape |
