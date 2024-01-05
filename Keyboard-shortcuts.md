@@ -7,11 +7,10 @@
 | Toggle completed | Ctrl + H  | Ctrl + H |
 | Reset search and filters | Ctrl + 0  | Cmd + 0 |
 | Archive completed todos | Ctrl + Alt + A  | Ctrl + Alt + A |
-| Hide sleek | -  | Ctrl + H |
 | Open file | Ctrl + O  | Cmd + O |
 | Switch to file | Ctrl + 1 to 9  | Cmd + 1 to 9 |
 | Open settings | Ctrl + ,  | Cmd + , |
-| Hide application window | Ctrl + D  | Cmd + H |
+| Hide application window | - | Cmd + H |
 | Toggle drawer | Ctrl + B  | Cmd + B |
 | Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
 | Toggle theme | Ctrl + Alt + D  | Ctrl + Alt + D |
