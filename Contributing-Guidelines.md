@@ -13,7 +13,6 @@ We're actively inviting passionate contributors skilled in `React`, `TypeScript`
 4. [Testing](#testing)
 5. [Coding Guidelines](#coding-guidelines)
 6. [Commit Guidelines](#commit-guidelines)
-7. [Code of Conduct](#code-of-conduct)
 
 ## Getting Started
 
