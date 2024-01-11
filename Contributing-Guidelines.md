@@ -26,7 +26,7 @@ Our goal for Sleek is to maintain a clean and well-coded project. We prioritize 
 
 ### Reporting Issues
 
-If you encounter any issues or bugs while using sleek, please open an issue on the GitHub repository. When reporting issues, please provide detailed information about the problem, including steps to reproduce and any error messages or logs if applicable.
+If you encounter any issues or bugs while using sleek, please open an [issue on the GitHub repository](https://github.com/ransome1/sleek/issues). When reporting issues, please provide detailed information about the problem, including steps to reproduce and any error messages or logs if applicable.
 
 ### Feature Requests
 
@@ -51,7 +51,7 @@ We will review your pull request as soon as possible. Your contributions are gre
 
 ### GitHub Issue Backlog
 
-Before starting work on sleek, we recommend reviewing the GitHub Issue backlog to align your contributions with existing issues. This helps avoid duplication of efforts and ensures that your work aligns with the project roadmap. If you find an issue that you would like to contribute to, please indicate your interest by commenting on the issue.
+Before starting work on sleek, we recommend reviewing the [GitHub Issue backlog](https://github.com/ransome1/sleek/issues) to align your contributions with existing issues. This helps avoid duplication of efforts and ensures that your work aligns with the project roadmap. If you find an issue that you would like to contribute to, please indicate your interest by commenting on the issue.
 
 ## Development Setup
 
