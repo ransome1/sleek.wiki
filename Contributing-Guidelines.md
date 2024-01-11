@@ -30,7 +30,7 @@ If you encounter any issues or bugs while using sleek, please open an [issue on 
 
 ### Feature Requests
 
-**If your feature request is more of a loose idea and you are unsure about its implementation or potential impact, please discuss it first in the GitHub Discussions section: [Link to Discussions](https://github.com/ransome1/sleek/discussions). Engage with the community and gather feedback before submitting a formal feature request.**
+**If your feature request is more of a loose idea and you are unsure about its implementation or potential impact, please discuss it first in the [GitHub Discussions section](https://github.com/ransome1/sleek/discussions). Engage with the community and gather feedback before submitting a formal feature request.**
 
 If you have ideas for new features or improvements, we encourage you to open a feature request issue on GitHub. Describe the desired functionality or improvement in detail to help us understand and evaluate the suggestion.
 
