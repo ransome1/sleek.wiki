@@ -35,6 +35,12 @@
 | Empty search field (when search field has value) | Escape  | Escape |
 | Hide search field (when search field has no value) | Escape  | Escape |
 
+### Drawer
+
+| Function  | Windows & Linux | MacOS |
+| ------------- | ------------- | ------------- |
+| Show option to exclude attribute | Press and hold Cmd/Ctrl  | Press and hold Ctrl |
+
 ### Dialog
 
 | Function  | Windows & Linux | MacOS |
