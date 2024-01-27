@@ -14,7 +14,6 @@
 | Toggle drawer | Ctrl + B  | Cmd + B |
 | Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
 | Toggle theme | Ctrl + Alt + D  | Ctrl + Alt + D |
-| Close drawer | Escape  | Escape |
 
 ### Todo list
 
@@ -39,7 +38,7 @@
 
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
-| Show option to exclude attribute | Press and hold Cmd/Ctrl  | Press and hold Ctrl |
+| Close drawer | Escape  | Escape |
 
 ### Dialog
 
