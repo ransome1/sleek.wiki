@@ -1,4 +1,4 @@
-Search filters empower users to create templates based on search queries, streamlining the process for frequent searches or more complex queries. This eliminates the need to rewrite intricate searches every time users want to find todos.
+Search filters empower users to create templates based on search queries, streamlining the process for frequent searches or more complex queries, especially when combined with the [advanced search function](https://github.com/ransome1/sleek/wiki/Filter-Expressions-for-Advanced-Search). This eliminates the need to rewrite intricate searches every time users want to find todos.
 
 Since there are no default search filters, users must start from scratch. To create one, they simply enter a query into the search text field. Next, users can choose one of three options to proceed:
 1. Click the arrow-down icon on the left side of the search text field.
