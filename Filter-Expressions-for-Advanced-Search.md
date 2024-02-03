@@ -1,6 +1,8 @@
 ## Overview
 
-This page describes an *advanced search* feature which can be used in the sleek search bar (and perhaps in other ways in the future). If the text you type in the search bar is not a well-formed filter expression, sleek will try to search for exactly what you typed as a literal string match.  The remainder of this page describes the filter expressions in detail.
+This page describes an `advanced search` feature which can be used in the sleek search bar. If the text you type in the search bar is not a well-formed filter expression, sleek will try to search for exactly what you typed as a literal string match.
+
+The `advanced search` functionality seamlessly integrates with the [search filter feature](https://github.com/ransome1/sleek/wiki/Search-filters), enabling a faster and more efficient use of the application.
 
 ## Quick Start
 
