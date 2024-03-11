@@ -1,4 +1,4 @@
-This page documents settings in sleek, which are not accessible in the user interface. These settings must be set in sleek's config file.
+This page documents settings in sleek, which are not accessible in the user interface. These settings must be set in [sleek's config file](https://github.com/ransome1/sleek/wiki/User-data-folder-location).
 
 ### excludeLinesWithPrefix
 * Default: `null`
