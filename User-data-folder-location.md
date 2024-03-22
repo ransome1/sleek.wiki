@@ -2,6 +2,7 @@ sleek utilizes configuration files for the permanent storage of data on the hard
 * Windows: `C:\Users\[YOUR_USERNAME]\AppData\Roaming\sleek\userData`
 * macOS: `~/Library/Application Support/sleek/userData`
 * Linux: `~/.config/sleek/userData`
+* Flatpak: `~/.var/app/com.github.ransome1.sleek/config/sleek/userData/config.json`
 
 Here you will find 3 files:
 - `config.json` (User configuration)
