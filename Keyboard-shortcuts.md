@@ -19,7 +19,6 @@
 
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
-| Show search filters  | Ctrl + Shift + F  | Cmd + Shift + F |
 | Open todo (when row is selected) | Enter  | Enter |
 | Delete todo (when row is selected) | Ctrl + Backspace or Delete  | Cmd + Backspace or Delete |
 | Moves up & down the focus within todo list (when list is focused) | Arrow Up/Down  | Arrow Up/Down |
@@ -31,6 +30,7 @@
 
 | Function  | Windows & Linux | MacOS |
 | ------------- | ------------- | ------------- |
+| Show search filters  | Ctrl + Shift + F  | Cmd + Shift + F |
 | Save value of search field as new todo (when search field is focused) | Ctrl + Enter  | Cmd + Enter |
 | Empty search field (when search field has value) | Escape  | Escape |
 | Hide search field (when search field has no value) | Escape  | Escape |
