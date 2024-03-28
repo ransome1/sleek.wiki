@@ -12,20 +12,14 @@ This attribute can be used to exclude lines in the todo.txt file from being pars
 
 To exclude the first line set `"excludeLinesWithPrefix"# : ['##']`
 
-## File watcher
-### fileWatcherAtomic
-* Default: `1000`
-* Expects: `integer`
-* Introduced: `v2.0.12`
+### chokidarOptions
+* Default: ```{
+	"awaitWriteFinish": {
+		"stabilityThreshold": 100,
+		"pollInterval": 100
+	}
+}```
+* Expects: `object`
+* Introduced: `v2.0.13`
 
-### fileWatcherPolling
-* Default: `false`
-* Expects: `boolean`
-* Introduced: `v2.0.12`
-
-### fileWatcherPollingInterval
-* Default: `100`
-* Expects: `integer`
-* Introduced: `v2.0.12`
-
-In certain cases, when files are synchronized using tools like Syncthing or Dropbox, the synchronization process may erroneously appear as a file deletion. You have the option to raise this number to identify a threshold that avoids encountering this problem in your specific environment. sleek is incorporating chokidar. To learn how and when to change these settings, please to this [documentation](https://github.com/paulmillr/chokidar).
+In certain cases, when files are synchronized using tools like Syncthing or Dropbox, the synchronization process may erroneously appear as a file deletion. sleek is incorporating chokidar as filewatcher. This setting allows you to apply all available chokidar options. To learn how and when to change these settings, please to this [documentation](https://github.com/paulmillr/chokidar).
