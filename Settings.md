@@ -22,4 +22,4 @@ To exclude the first line set `"excludeLinesWithPrefix"# : ['##']`
 * Expects: `object`
 * Introduced: `v2.0.13`
 
-In certain cases, when files are synchronized using tools like Syncthing or Dropbox, the synchronization process may erroneously appear as a file deletion. sleek is incorporating chokidar as filewatcher. This setting allows you to apply all available chokidar options. To learn how and when to change these settings, please to this [documentation](https://github.com/paulmillr/chokidar).
+In certain cases, when files are synchronized using tools like Syncthing or Dropbox, the synchronization process may erroneously appear as a file deletion. sleek is incorporating chokidar as filewatcher. This setting allows you to apply all available chokidar options. To learn how and when to change these settings, please to this [documentation](https://github.com/paulmillr/chokidar?tab=readme-ov-file#performance).
