@@ -10,7 +10,7 @@ This attribute can be used to exclude lines in the todo.txt file from being pars
     ## commented line, which must not be parsed by sleek
     (A) An actual todo, which should be +parsed
 
-To exclude the first line set `"excludeLinesWithPrefix"# : ['##']`
+To exclude the first line set `"excludeLinesWithPrefix": ['##']`
 
 ### chokidarOptions
 * Default: ```{
