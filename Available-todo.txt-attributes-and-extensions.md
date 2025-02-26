@@ -1,4 +1,4 @@
-sleek is a task manager that uses the [todo.txt syntax](https://github.com/todotxt/todo.txt).
+sleek is a task manager that uses the [todo.txt syntax](https://github.com/todotxt/todo.txt). Your todos are stored in a simple text file. [Here's why](https://github.com/todotxt/todo.txt?tab=readme-ov-file#why-plain-text).
 
 Just enter a text string following these rules, and sleek takes care of the rest. For example: `(C) Build a cool +shack in the @garden due:tomorrow`
 
