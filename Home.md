@@ -1,4 +1,5 @@
-## sleek (> 2.0) features
+## sleek features
+This application is based on the [todo.txt syntax](https://github.com/todotxt/todo.txt).
 * Uses existing todo.txt files or creates new ones
 * File watcher scans todo.txt files for changes
 * Simultaneously manage multiple todo.txt files
