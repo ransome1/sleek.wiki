@@ -1,6 +1,6 @@
 sleek is a task manager that uses the [todo.txt syntax](https://github.com/todotxt/todo.txt). Your todos are stored in a simple text file. [Here's why](https://github.com/todotxt/todo.txt?tab=readme-ov-file#why-plain-text).
 
-Just enter a text string following these rules, and sleek takes care of the rest. For example: `(C) Build a cool +shack in the @garden due:tomorrow`
+Once you've created your `todo.txt` file, you can start adding tasks to it, with each line representing a new todo. Alternatively, you can let sleek handle it for you. For example, you might add a task like: `(C) Build a cool +shack in the @garden due:tomorrow`. Just follow these rules:
 
 ## Priority
 To give essential tasks the prominence they deserve on your to-do list, just add a `(A)` at the start of the task. Remember that while `(A)` is one option, you can choose any letter from `A to Z`. However, only priorities A to C will display with a colored bar alongside them, while all other priorities will feature a neutral gray bar.
