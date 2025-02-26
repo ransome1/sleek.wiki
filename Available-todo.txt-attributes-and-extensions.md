@@ -1,10 +1,14 @@
+sleek is a task manager that uses the [todo.txt syntax](https://github.com/todotxt/todo.txt).
+
+Just enter a text string following these rules, and sleek takes care of the rest. For example: `(C) Build a cool +shack in the @garden due:tomorrow`
+
 ## Priority
 To give essential tasks the prominence they deserve on your to-do list, just add a `(A)` at the start of the task. Remember that while `(A)` is one option, you can choose any letter from `A to Z`. However, only priorities A to C will display with a colored bar alongside them, while all other priorities will feature a neutral gray bar.
 
 ## Contexts and projects
 When dealing with projects that consist of multiple tasks, you can designate these tasks by adding a `+` sign followed by the project's name. Contexts, on the other hand, define the specific situations in which a particular task is relevant to you. Drawing inspiration from David Allen's `Getting Things Done` concept, contexts could be locations like home, work, shopping, or activities involving specific individuals or devices.
 
-To incorporate a context, simply attach a `@` symbol followed by the context's name. For further details on todo.txt, you can refer to [this link](https://github.com/todotxt/todo.txt).
+To incorporate a context, simply attach a `@` symbol followed by the context's name. For further details on todo.txt, you can refer to [this link](https://github.com/todotxt/todo.txt?tab=readme-ov-file#project).
 
 Keep in mind that both projects and contexts should be written as single words without spaces. You have the flexibility to add as many projects and contexts as you need.
 
