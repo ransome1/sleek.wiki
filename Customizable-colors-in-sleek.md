@@ -2,11 +2,7 @@ sleek allows you to personalize sleek's color scheme to match your preferences o
 
 ## Where to Find colors.json
 
-The `colors.json` file is located in your sleek user data directory. The exact location depends on your operating system:
-
-- **Windows**: `C:\Users\<YourUsername>\AppData\Roaming\sleek\colors.json`
-- **macOS**: `/Users/<YourUsername>/Library/Application Support/sleek/colors.json`
-- **Linux**: `/home/<YourUsername>/.config/sleek/colors.json`
+The `colors.json` file is located in your sleek user data directory. The [exact location](https://github.com/ransome1/sleek/wiki/User-data-folder-location) depends on your operating system.
 
 ## How to Modify Colors
 
