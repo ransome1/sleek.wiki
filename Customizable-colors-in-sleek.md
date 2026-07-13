@@ -20,4 +20,4 @@ To modify the colors, follow these steps:
 
 ## Light/Dark Theme Modes
 
-sleek supports both light and dark theme modes. The theme mode can be switched in sleek settings. The theme colors defined in the `colors.json` file will be used for the respective theme mode.
+sleek supports both light and dark theme modes. The theme mode can be switched in sleek's settings. The theme colors defined in the `colors.json` file will be used for the respective theme mode.
