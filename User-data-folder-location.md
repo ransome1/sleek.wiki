@@ -6,6 +6,6 @@ sleek utilizes configuration files for the permanent storage of data on the hard
 
 Here you will find 3 files:
 - `config.json` (User configuration)
-- `customStyles.css` ([Custom CSS styling](https://github.com/ransome1/sleek/wiki/Custom-CSS))
+- `colors.json` ([Customizable colors](https://github.com/ransome1/sleek/wiki/Customizable-colors-in-sleek))
 - `filters.json` (Saved filters)
 - `notifiedTodoObjects.json` ([Hashes of todos with the purpose of preventing duplicate notifications](https://github.com/ransome1/sleek/wiki/Notifications-and-badges#prevention-of-duplicate-notifications))
