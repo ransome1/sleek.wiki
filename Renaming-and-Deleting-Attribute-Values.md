@@ -11,7 +11,7 @@ Right-click any attribute value (project, context, priority, etc.) in sleek to r
    - In the grid (group headlines or within rows)
 2. **Select "Rename"** or **"Delete"** from the menu
 3. **Confirm** your change
-4. Done! All affected todos update automatically
+4. All affected todos update automatically
 
 ## Examples
 
