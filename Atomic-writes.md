@@ -4,7 +4,7 @@
 
 ## Why it exists
 
-Atomic Write ensures your todo data stays safe during file operations. It prevents corruption that could happen if something interrupts the writing process.
+Atomic writes ensure your todo data stays safe during file operations. It prevents corruption that could happen if something interrupts the writing process.
 
 ## How it works
 
