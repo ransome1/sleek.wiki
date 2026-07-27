@@ -1,6 +1,6 @@
 > **Version History:**
 > 
-> Introduced in v2.0.27
+> Introduced in v2.0.26
 
 ## Why it exists
 
