@@ -1,3 +1,7 @@
+> **Version History:**
+> 
+> Introduced in v2.0.26
+
 sleek allows you to personalize sleek's color scheme to match your preferences or accessibility needs. You can customize colors through the `colors.json` configuration file, which controls sleek's semantic colors, theme colors, navigation colors, and priority attribute colors.
 
 ## Where to Find colors.json
