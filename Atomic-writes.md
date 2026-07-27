@@ -1,3 +1,7 @@
+> **Version History:**
+> 
+> Introduced in v2.0.27
+
 ## Why it exists
 
 Atomic Write ensures your todo data stays safe during file operations. It prevents corruption that could happen if something interrupts the writing process.
