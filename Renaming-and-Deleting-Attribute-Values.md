@@ -1,4 +1,6 @@
-**Available in sleek 2.0.27 onwards**
+> **Version History:**
+> 
+> Introduced in v2.0.27
 
 ## Quick Overview
 
