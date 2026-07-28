@@ -1,10 +1,9 @@
 > **Version History:**
-> 
-> Introduced in v2.0.26
+> - Introduced in v2.0.26
 
 ## Why it exists
 
-Atomic writes ensure your todo data stays safe during file operations. It prevents corruption that could happen if something interrupts the writing process.
+Safe Writes ensures your todo data stays secure during file operations. It prevents corruption that could happen if something interrupts the writing process.
 
 ## How it works
 
