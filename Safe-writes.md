@@ -23,3 +23,7 @@ sleek creates a `.bak` backup file containing your original data before replacin
 - **If sleek crashes during the write**: You might find a `.bak` file in your todo folder (e.g., `todo.txt.bak`)
 - **What this means**: The `.bak` file contains your original data. Your file is safe even if the crash interrupted the replacement
 - **What to do**: You can safely delete any `.bak` files manually
+
+## Disabling Safe Writes
+
+⚠️ Safe Writes is **enabled by default**. However, you can disable it if you are experiencing issues during the write process in settings.
