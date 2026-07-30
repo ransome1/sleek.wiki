@@ -2,8 +2,6 @@
 > 
 > Introduced in v2.0.27
 
-## Quick Overview
-
 Right-click any attribute value (project, context, priority, etc.) in sleek to rename or remove it across all your todos instantly.
 
 ## How to Use
