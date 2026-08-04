@@ -18,6 +18,6 @@ Right-click any attribute value (project, context, priority, etc.) in sleek to r
 ## Important Notes
 
 - **Case-sensitive**: `@work` and `@Work` are different
-- **Friendly dates**: When `Use human friendly dates` is enabled, date attributes won't show a context menu (toggle the setting to rename/remove specific dates)
+- **Date attributes**: Date attributes (due:, t:) do not support renaming or removal via context menu
 - **All affected todos update** at once
 - Changes save automatically

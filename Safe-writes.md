@@ -1,5 +1,3 @@
-# Safe Writes
-
 > **Version History:**
 > - Introduced in v2.0.26
 
