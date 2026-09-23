@@ -19,11 +19,19 @@ When you archive, sleek:
 2. Set up a **Done File** (typically `done.txt` in the same folder as your `todo.txt`)
 3. Done!
 
-## How to Archive
+## How to Archive all completed todos
 
 1. Mark tasks as complete in sleek (add `x` at the start)
-2. Click the **Archive** button
+2. Click the **Archive** button in the navigation bar or use the keyboard shortcut
 3. All completed tasks move to your archive file
+
+## How to Archive a single todo
+
+1. Right-click on a todo
+2. Click the Archive button in the context menu
+3. The single todo, regardless of its status (completed or not), will be moved to the defined **Done File**
+
+You can archive individual todos by right-clicking on a todo and selecting **Archive** from the context menu.
 
 ## Example
 

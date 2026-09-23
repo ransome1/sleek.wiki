@@ -1,6 +1,6 @@
 ### Application wide
 
-| Function  | Windows & Linux | MacOS |
+| Function  | Windows & Linux | macOS |
 | ------------- | ------------- | ------------- |
 | Add a new todo  | Ctrl + N  | Cmd + N  |
 | Find  | Ctrl + F  | Cmd + F |
@@ -17,7 +17,7 @@
 
 ### Todo list
 
-| Function  | Windows & Linux | MacOS |
+| Function  | Windows & Linux | macOS |
 | ------------- | ------------- | ------------- |
 | Open todo (when row is selected) | Enter  | Enter |
 | Delete todo (when row is selected) | Ctrl + Backspace or Delete  | Cmd + Backspace or Delete |
@@ -28,7 +28,7 @@
 
 ### Search field
 
-| Function  | Windows & Linux | MacOS |
+| Function  | Windows & Linux | macOS |
 | ------------- | ------------- | ------------- |
 | Show search filters  | Ctrl + Shift + F  | Cmd + Shift + F |
 | Save value of search field as new todo (when search field is focused) | Ctrl + Enter  | Cmd + Enter |
@@ -38,13 +38,13 @@
 
 ### Drawer
 
-| Function  | Windows & Linux | MacOS |
+| Function  | Windows & Linux | macOS |
 | ------------- | ------------- | ------------- |
 | Close drawer | Escape  | Escape |
 
 ### Dialog
 
-| Function  | Windows & Linux | MacOS |
+| Function  | Windows & Linux | macOS |
 | ------------- | ------------- | ------------- |
 | Save todo (when text field is focused) | Ctrl + Enter  | Cmd + Enter |
 | Move through filters (when filter suggestions are visible) | Arrow Up/Down  | Arrow Up/Down |
