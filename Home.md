@@ -23,7 +23,7 @@ sleek is a todo manager based on the [todo.txt syntax](https://github.com/todotx
 * [Speaking dates](https://github.com/ransome1/sleek/wiki/Available-todo.txt-attributes-and-extensions#friendlyspeaking-date-names) can be entered for due and threshold dates
 * Marking a [recurring todo](https://github.com/ransome1/sleek/wiki/Recurring-todos-(rec:)) as complete, will create a new todo
 * Navigable with [keyboard shortcuts](https://github.com/ransome1/sleek/wiki/Keyboard-shortcuts)
-* [Due date notifications](https://github.com/ransome1/sleek/wiki/Notifications)
+* [Due date notifications](https://github.com/ransome1/sleek/wiki/Notifications-and-badges)
 * Toggle between dark and light mode
 * Completed todos can be shown, hidden, and archived
 * [Rename and remove attributes](https://github.com/ransome1/sleek/wiki/Renaming-and-removing-attributes) across all todos instantly via right-click context menu
@@ -43,3 +43,4 @@ sleek is a todo manager based on the [todo.txt syntax](https://github.com/todotx
   - Russian
   - Korean
   - Hindi
+* [Settings](https://github.com/ransome1/sleek/wiki/Settings) for display, dates, notifications, tray and more
