@@ -37,3 +37,6 @@ If you wish to create a recurring todo, you must define the recurrence interval 
 _Currently, there isn't an actual function linked to this. Pomodoro intervals will be parsed and visualized solely to ensure compatibility with other tools._
 
 The [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique) is a time management strategy that enhances productivity by dividing work into concentrated sessions, usually lasting 25 minutes each, referred to as Pomodoros, followed by brief 5-minute pauses. You choose a task, set a timer, and fully engage in it until the timer signals a break. In sleek, you can track the Pomodoros dedicated to a specific task using the `pm:` extension. For instance, `pm:4` signifies that you've already completed four 25-minute intervals on this particular todo.
+
+## Custom key:value pairs
+You can add any `key:value` pair to a todo, such as `project-x:alpha`, and sleek keeps it in the todo text. sleek itself only handles these keys: `due`, `t`, `rec`, `pm`, `h` and `pri`. Other pairs are highlighted in the todo list, but clicking them does nothing. They also do not appear in the drawer.
