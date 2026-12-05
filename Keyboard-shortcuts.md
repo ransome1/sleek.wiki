@@ -14,6 +14,8 @@
 | Toggle drawer | Ctrl + B  | Cmd + B |
 | Toggle navigation | Ctrl + Alt + H  | Ctrl + Alt + H |
 | Toggle theme | Ctrl + Alt + D  | Ctrl + Alt + D |
+| Undo | Ctrl + Z  | Cmd + Z |
+| Redo | Ctrl + Shift + Z  | Cmd + Shift + Z |
 
 ### Todo list
 

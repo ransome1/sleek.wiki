@@ -16,6 +16,7 @@ The **Key** column is the name the setting is stored under in the config file.
 | Setting | Key | Default | What it does | Where to change it |
 | --- | --- | --- | --- | --- |
 | Protect todos from data loss if sleek crashes during a save | `enableSafeWrites` | `true` | sleek writes to a temporary copy first and keeps a backup, so your todo file is not damaged if the app crashes while saving. Not used in Mac App Store builds. See [safe writes](https://github.com/ransome1/sleek/wiki/Safe-writes). | Settings dialog |
+| Undo history limit | `undoHistoryLimit` | `10` (steps) | Sets how many steps undo and redo can go back and forward. `0` turns undo off. See [undo and redo](https://github.com/ransome1/sleek/wiki/Undo-and-redo). | Config file only, not in the user interface |
 | Chokidar options | `chokidarOptions` | `{"awaitWriteFinish": {"stabilityThreshold": 100, "pollInterval": 100}}` | Expects: `object`.<br>Introduced: `v2.0.13`.<br>In certain cases, when files are synchronized using tools like Syncthing or Dropbox, the synchronization process may erroneously appear as a file deletion. sleek is incorporating chokidar as filewatcher. This setting allows you to apply all available chokidar options. To learn how and when to change these settings, please to this [documentation](https://github.com/paulmillr/chokidar?tab=readme-ov-file#performance). | Config file only, not in the user interface |
 
 ## Dates

@@ -43,4 +43,5 @@ sleek is a todo manager based on the [todo.txt syntax](https://github.com/todotx
   - Russian
   - Korean
   - Hindi
+* [Undo and redo](https://github.com/ransome1/sleek/wiki/Undo-and-redo) for todo changes, with Ctrl/Cmd + Z and Ctrl/Cmd + Shift + Z
 * [Settings](https://github.com/ransome1/sleek/wiki/Settings) for display, dates, notifications, tray and more
