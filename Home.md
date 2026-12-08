@@ -27,14 +27,16 @@ sleek is a todo manager based on the [todo.txt syntax](https://github.com/todotx
 * Toggle between dark and light mode
 * Completed todos can be shown, hidden, and archived
 * [Rename and remove attributes](https://github.com/ransome1/sleek/wiki/Renaming-and-removing-attributes) across all todos instantly via right-click context menu
-* Language options
+* [Undo and redo](https://github.com/ransome1/sleek/wiki/Undo-and-redo) for todo changes
+* [Settings](https://github.com/ransome1/sleek/wiki/Settings) for display, dates, notifications, tray and more
+* * Language options
   - English
   - German
   - Italian
   - Spanish
   - French
   - Simplified Chinese
-  - Brazilian Portugese
+  - Brazilian Portuguese
   - Japanese
   - Turkish
   - Hungarian
@@ -43,5 +45,3 @@ sleek is a todo manager based on the [todo.txt syntax](https://github.com/todotx
   - Russian
   - Korean
   - Hindi
-* [Undo and redo](https://github.com/ransome1/sleek/wiki/Undo-and-redo) for todo changes, with Ctrl/Cmd + Z and Ctrl/Cmd + Shift + Z
-* [Settings](https://github.com/ransome1/sleek/wiki/Settings) for display, dates, notifications, tray and more
