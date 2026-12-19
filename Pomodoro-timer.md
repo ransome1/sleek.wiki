@@ -3,8 +3,6 @@
 
 sleek can count the pomodori you have spent on a todo. A pomodoro is a focused work session followed by a short break, as described in the [Pomodoro Technique](https://en.wikipedia.org/wiki/Pomodoro_Technique). sleek keeps the count in the todo itself, using the `pm:` attribute, so the count stays in your todo.txt file.
 
-<img width="1328" alt="Screenshot 2026-12-19 at 16 59 38" src="https://github.com/user-attachments/assets/49cd5123-6d09-4336-90c8-36aa7a201dfd" />
-
 ## Counting pomodori with pm:N
 
 Add `pm:N` to a todo, where `N` is the number of pomodori you have already finished on it. For example, `Write report pm:4` means four pomodori are finished. `pm:0` is valid and means none are finished yet.
@@ -13,14 +11,16 @@ You can also set the count in the todo dialog. It has a picker with a tomato ico
 
 ## The start button and the count chip
 
+<img width="447" height="123" alt="Screenshot 2026-12-19 at 16 59 02" src="https://github.com/user-attachments/assets/cf4455db-79e1-4aaa-8c3c-927704ab3415" />
+
 When a todo has a valid `pm:N`, its row shows a chip with a tomato icon and the count. Next to the chip is a red start button with a timer icon.
 
 - Click the start button to open the full-screen timer for that todo.
 - Click the chip to filter the list by that count. For example, clicking the chip for `pm:4` shows only the todos with `pm:4`.
 
-<img width="447" height="123" alt="Screenshot 2026-12-19 at 16 59 02" src="https://github.com/user-attachments/assets/cf4455db-79e1-4aaa-8c3c-927704ab3415" />
-
 ## The full-screen timer
+
+<img width="1257" alt="Screenshot 2026-12-19 at 17 05 05" src="https://github.com/user-attachments/assets/89ffcf19-890c-4069-91b6-01f1197bda22" />
 
 The timer covers the window and dims the rest of sleek. In the middle is a box with:
 
